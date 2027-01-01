@@ -1,50 +1,17 @@
-
 {
-  "name": "Custom jinsb Repo",
-  "identifier": "com.custom.jinsb.repo",
-  "packages": [
-    {
-      "id": "ellekit",
-      "name": "ElleKit",
-      "version": "1.2",
-      "arch": "arm64",
-      "type": "framework",
-      "source": "https://github.com/tealbathingsuit/ellekit",
-      "target_bundles": [
-        "com.atebits.Tweetie2"
-      ],
-      "files": [
-        {
-          "url": "https://raw.githubusercontent.com/l-ituki8000/itk-jinsb/main/packages/ellekit/ElleKit-arm64.deb",
-          "dest": "ElleKit-arm64.deb"
-        }
-      ],
-      "dependencies": []
-    },
-    {
-      "id": "neofreebird",
-      "name": "NeoFreeBird",
-      "version": "7.5.0",
-      "arch": "arm64",
-      "type": "tweak",
-      "source": "https://github.com/NeoFreeBird/app",
-      "target_bundles": [
-        "com.atebits.Tweetie2"
-      ],
-      "files": [
-        {
-          "url": "https://raw.githubusercontent.com/l-ituki8000/itk-jinsb/main/packages/neofreebird/bhtwitter.dylib",
-          "dest": "bhtwitter.dylib"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/l-ituki8000/itk-jinsb/main/packages/neofreebird/BHTwitter.bundle.zip",
-          "dest": "BHTwitter.bundle",
-          "extract": true
-        }
-      ],
-      "dependencies": [
-        "ellekit"
-      ]
-    }
-  ]
+ "name": "itk-jinsb",
+ "description": "Sasaki's jinsb source.",
+ "packages": [
+  {
+   "id": "com.sasaki.xhello",
+   "name": "X Hello (test)",
+   "version": "1.0",
+   "author": "Sasaki",
+   "description": "Install/inject pipeline test. Only writes a log line in X.",
+   "section": "Apps",
+   "app": "com.atebits.Tweetie2",
+   "file": "packages/com.sasaki.xhello-1.0.json",
+   "sha256": "424cc9aa161847e7286d16efd86f9a87cd5d030fbb87943fc62a49eced710fce"
+  }
+ ]
 }
