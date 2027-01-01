@@ -3,15 +3,15 @@
  "description": "Sasaki's jinsb source.",
  "packages": [
   {
-   "id": "com.sasaki.xhello",
-   "name": "X Hello (test)",
+   "id": "com.sasaki.xplus",
+   "name": "X Plus (itk)",
    "version": "1.0",
-   "author": "Sasaki",
-   "description": "Install/inject pipeline test. Only writes a log line in X.",
+   "author": "Sasaki (after NeoFreeBird, GPL-3.0)",
+   "description": "No ads, hide reposts/quote/AI/paid posts, no Grok or Subscribe button, Twitter branding, media save (experimental).",
    "section": "Apps",
    "app": "com.atebits.Tweetie2",
-   "file": "packages/com.sasaki.xhello-1.0.json",
-   "sha256": "424cc9aa161847e7286d16efd86f9a87cd5d030fbb87943fc62a49eced710fce"
+   "file": "packages/com.sasaki.xplus-1.0.json",
+   "sha256": "9897f0713f476117952070d050083c6829e1d2b6f0fcb89499502a0ac546df25"
   }
  ]
 }
