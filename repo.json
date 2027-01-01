@@ -1,1 +1,50 @@
 
+{
+  "name": "Custom jinsb Repo",
+  "identifier": "com.custom.jinsb.repo",
+  "packages": [
+    {
+      "id": "ellekit",
+      "name": "ElleKit",
+      "version": "1.2",
+      "arch": "arm64",
+      "type": "framework",
+      "source": "https://github.com/tealbathingsuit/ellekit",
+      "target_bundles": [
+        "com.atebits.Tweetie2"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/l-ituki8000/itk-jinsb/main/packages/ellekit/ElleKit-arm64.deb",
+          "dest": "ElleKit-arm64.deb"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "neofreebird",
+      "name": "NeoFreeBird",
+      "version": "7.5.0",
+      "arch": "arm64",
+      "type": "tweak",
+      "source": "https://github.com/NeoFreeBird/app",
+      "target_bundles": [
+        "com.atebits.Tweetie2"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/l-ituki8000/itk-jinsb/main/packages/neofreebird/bhtwitter.dylib",
+          "dest": "bhtwitter.dylib"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/l-ituki8000/itk-jinsb/main/packages/neofreebird/BHTwitter.bundle.zip",
+          "dest": "BHTwitter.bundle",
+          "extract": true
+        }
+      ],
+      "dependencies": [
+        "ellekit"
+      ]
+    }
+  ]
+}
